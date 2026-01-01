@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "322292564022",
+    "project_id": "fir-wael-92d1e",
+    "storage_bucket": "fir-wael-92d1e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:322292564022:android:fad377f9800597c78b5897",
+        "android_client_info": {
+          "package_name": "com.example.e_commerce_dashboard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDlWLdV-Z_ra3jtH-VfISPzF8gtrqhcXfc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:322292564022:android:248e3a9dd6cd61548b5897",
+        "android_client_info": {
+          "package_name": "com.example.firebase_wael"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDlWLdV-Z_ra3jtH-VfISPzF8gtrqhcXfc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:322292564022:android:992e9731091239638b5897",
+        "android_client_info": {
+          "package_name": "com.example.flutter_ecommerce"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDlWLdV-Z_ra3jtH-VfISPzF8gtrqhcXfc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

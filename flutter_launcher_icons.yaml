@@ -1,0 +1,21 @@
+flutter_launcher_icons:
+  image_path: "assets/images/lcooon.png"
+
+  android: true
+  ios: true
+  remove_alpha_ios: true
+
+  web:
+    generate: true
+    image_path: "assets/images/lcooon.png"
+    background_color: "#ffffff"
+    theme_color: "#ffffff"
+
+  windows:
+    generate: true
+    image_path: "assets/images/lcooon.png"
+    icon_size: 256
+
+  macos:
+    generate: true
+    image_path: "assets/images/lcooon.png"
